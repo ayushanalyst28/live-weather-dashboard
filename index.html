@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+
+        <header class="heading">
+            <h1>Weather Dashboard</h1>
+            <p>Check current weather and 5-day forecast</p>
+        </header>
+
+        <form id="form" class="search-box">
+            <input
+                type="text"
+                id="city"
+                placeholder="Enter city name..."
+                autocomplete="off"
+                aria-label="Enter city name"
+            >
+            <button type="submit" id="search-btn">Search</button>
+        </form>
+
+        <p id="status" role="status" aria-live="polite"></p>
+
+        <section id="current-weather" class="current-weather">
+            <!-- Current weather will appear here -->
+        </section>
+
+        <section class="forecast-section">
+            <h2>5-Day Forecast</h2>
+            <div id="forecast" class="forecast-grid">
+                <!-- Forecast cards will appear here -->
+            </div>
+        </section>
+
+        <footer>
+            <p>Weather data provided by Open-Meteo</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
